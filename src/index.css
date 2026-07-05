@@ -1,0 +1,191 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background: #000;
+  color: white;
+}
+
+.container {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* Left Side */
+
+.left {
+  width: 50%;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+}
+
+.left h1 {
+  font-size: 38px;
+  margin-bottom: 20px;
+}
+
+.left input,
+.left textarea {
+  width: 100%;
+  margin-bottom: 15px;
+  padding: 12px;
+  font-size: 16px;
+  border: 2px solid white;
+  border-radius: 8px;
+  background: transparent;
+  color: white;
+  outline: none;
+}
+
+.left input::placeholder,
+.left textarea::placeholder {
+  color: #cfcfcf;
+}
+
+.left textarea {
+  height: 150px;
+  resize: none;
+}
+
+.left button {
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: white;
+  color: black;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.left button:hover {
+  background: #dddddd;
+}
+
+.left button:active {
+  transform: scale(0.96);
+}
+
+/* Right Side */
+
+.right {
+  width: 50%;
+  border-left: 2px solid white;
+  padding: 40px;
+}
+
+.right h1 {
+  font-size: 38px;
+  margin-bottom: 20px;
+}
+
+.notes-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+/* Sticky Note */
+
+.note {
+  width: 180px;
+  height: 220px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+
+  background-image: url("https://static.vecteezy.com/system/resources/previews/037/152/677/non_2x/sticky-note-paper-background-free-png.png");
+  background-size: cover;
+  background-position: center;
+
+  color: black;
+  border-radius: 10px;
+}
+
+.note h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.note p {
+  font-size: 13px;
+  color: #555;
+  word-break: break-word;
+}
+
+.delete-btn {
+  padding: 8px;
+  border: none;
+  border-radius: 5px;
+  background: crimson;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.delete-btn:hover {
+  background: darkred;
+}
+
+.delete-btn:active {
+  transform: scale(0.96);
+}
+
+.empty {
+  font-size: 20px;
+  color: lightgray;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+  }
+
+  .left,
+  .right {
+    width: 100%;
+    border-left: none;
+  }
+
+  .notes-container {
+    justify-content: center;
+  }
+}
+
+.btn-container {
+  display: flex;
+  gap: 8px;
+}
+
+.edit-btn {
+  flex: 1;
+  padding: 6px;
+  border: none;
+  border-radius: 5px;
+  background: #3b82f6;
+  color: white;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.edit-btn:hover {
+  background: #2563eb;
+}
+
+.edit-btn:active {
+  transform: scale(0.96);
+}
+
+.delete-btn {
+  flex: 1;
+}
